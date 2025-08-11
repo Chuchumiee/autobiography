@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Biography</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background: #fffffe;
+      color: #e6d4f1;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+
+    .container {
+      background: #a05858;
+      border-radius: 12px;
+      max-width: 900px;
+      width: 100%;
+      box-shadow: 0 8px 20px rgba(141, 78, 78, 0.6);
+      padding: 25px 30px;
+      box-sizing: border-box;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      margin-bottom: 25px;
+    }
+
+    .profile-pic {
+      width: 130px;
+      height: 170px;
+      border-radius: 50% / 65%;
+      border: 4px solid #6e2121;
+      background: #432f5a;
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 0 10px #d17474 inset;
+    }
+
+    .profile-pic img {
+      width: 100%;  
+      height: 100%;
+      object-fit: cover;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      color: #ffffff;
+      margin: 0 0 6px;
+      text-shadow: 1px 1px 2px #580000;
+    }
+
+    .section-title {
+      font-size: 1.3rem;
+      font-weight: bold;
+      color: #f8d1d1;
+      border-bottom: 2px solid #ffffff99;
+      margin-bottom: 8px;
+    }
+
+    p, li {
+      line-height: 1.5;
+      color: #ffffffcc;
+      font-size: 1rem;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 10px 0;
+    }
+
+    a {
+      color: #d5afff;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 550px) {
+      body {
+        padding: 25px 15px;
+      }
+
+      .container {
+        padding: 20px;
+      }
+
+      header {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+      }
+
+      h1 {
+        text-align: center;
+      }
+
+      .profile-pic {
+        width: 110px;
+        height: 145px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <article class="container">
+    <header>
+      <div class="profile-pic">
+        <img src="dianaa.jpg" alt="Diana Sofia" />
+      </div>
+      <div>
+        <h1>Diana Sofia L. Sta.Ana</h1>
+        <p>Bachelor of Science in Information Technology - 3A</p>
+      </div>
+    </header>
+
+    <section>
+      <div class="section-title">About Me</div>
+      <p>I am Diana Sofia L. Sta. Ana, 19 years old, from Quirino, Tagudin, Ilocos Sur. I'm Currently studying at Ilocos Sur Polytechnic State College</p>
+    </section>
+
+    <section>
+      <div class="section-title">My Hobbies and Interests</div>
+      <ul>
+        <li>Listening to music (especially during coding breakdowns).</li>
+        <li>Watching K-dramas.</li>
+        <li>Sleeping</li>
+      </ul>
+    </section>
+
+    <section>
+      <div class="section-title">Fun Facts About Me</div>
+      <p>Still not good at programming or techy stuff, but very good at asking questions that make ChatGPT work overtime. But I'm still growing my confidence in coding, and I believe consistency matters more than speed.</p>
+    </section>
+
+    <section>
+      <div class="section-title">Contacts</div>
+      <ul>
+        <li>Email: <a href="mailto:dianasofiasta.ana9@gmail.com">dianasofiasta.ana9@gmail.com</a></li>
+        <li>Phone: 09695415131</li>
+      </ul>
+    </section>
+  </article>
+</body>
+</html>
